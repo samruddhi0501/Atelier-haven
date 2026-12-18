@@ -1,0 +1,6 @@
+{
+  "name": "Interior Design Order Tracker",
+  "description": "Full-stack Interior Design Order Tracker featuring separate Admin and Client portals, MySQL/JDBC persistence, design and product catalog, shopping cart, wishlist, order management, and project work-order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

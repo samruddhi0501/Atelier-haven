@@ -1,0 +1,25 @@
+<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+<aside class="sidebar">
+    <div>
+        <div class="brand-mark">Atelier Haven</div>
+        <nav class="nav-list">
+            <a class="nav-link ${activePage == 'home' ? 'active' : ''}" href="${pageContext.request.contextPath}/client/home">Home</a>
+            <a class="nav-link ${activePage == 'designs' ? 'active' : ''}" href="${pageContext.request.contextPath}/client/designs">Explore Designs</a>
+            <a class="nav-link ${activePage == 'products' ? 'active' : ''}" href="${pageContext.request.contextPath}/client/products">Products</a>
+            <a class="nav-link ${activePage == 'wishlist' ? 'active' : ''}" href="${pageContext.request.contextPath}/client/wishlist">Wishlist</a>
+            <a class="nav-link ${activePage == 'cart' ? 'active' : ''}" href="${pageContext.request.contextPath}/client/cart">
+                <span>Cart</span>
+                <span class="tabular-nums">${sessionScope.cartCount != null ? sessionScope.cartCount : 0}</span>
+            </a>
+            <a class="nav-link ${activePage == 'orders' ? 'active' : ''}" href="${pageContext.request.contextPath}/client/orders">My Orders</a>
+            <a class="nav-link ${activePage == 'projects' ? 'active' : ''}" href="${pageContext.request.contextPath}/client/projects">Track My Project</a>
+            <a class="nav-link ${activePage == 'profile' ? 'active' : ''}" href="${pageContext.request.contextPath}/client/profile">My Profile</a>
+        </nav>
+    </div>
+    <div style="border-top: 1px solid var(--beige-border); padding-top: 16px;">
+        <div style="font-size: 13px; color: var(--charcoal-muted); margin-bottom: 10px; padding: 0 14px;">
+            <c:out value="${sessionScope.clientName}" />
+        </div>
+        <a class="nav-link" href="${pageContext.request.contextPath}/client/logout" style="color: var(--crimson);">Logout</a>
+    </div>
+</aside>

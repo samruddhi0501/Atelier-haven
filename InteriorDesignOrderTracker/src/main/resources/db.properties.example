@@ -1,0 +1,5 @@
+# Copy this file to db.properties on your server or set environment variables:
+# IDOT_DB_URL, IDOT_DB_USER, IDOT_DB_PASSWORD
+db.url=jdbc:mysql://localhost:3306/interior_design_tracker?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.user=root
+db.password=YOUR_MYSQL_PASSWORD
